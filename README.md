@@ -2,7 +2,7 @@
 
 | **Name:Karthi M** | | **Reg. No.:26012370** | |
 |---|---|---|---|
-| **Date:02/~!12/26** | | **Batch / Section:26ODJ153** | |
+| **Date:02/12/26** | | **Batch / Section:26ODJ153** | |
 
 ---
 
